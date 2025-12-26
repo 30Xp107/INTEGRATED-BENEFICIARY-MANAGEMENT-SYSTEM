@@ -293,12 +293,12 @@ const RedemptionPage = () => {
                 className="pl-9"
               />
             </div>
-            <Select value={frmFilter} onValueChange={setFrmFilter}>
+            <Select value={frmFilter} onValueChange={(v) => setFrmFilter(v === "all" ? "" : v)}>
               <SelectTrigger className="w-full sm:w-48" data-testid="redemption-frm-filter">
                 <SelectValue placeholder="All FRM Periods" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="">All FRM Periods</SelectItem>
+                <SelectItem value="all">All FRM Periods</SelectItem>
                 {uniqueFrmPeriods.map((period) => (
                   <SelectItem key={period} value={period}>
                     {period}

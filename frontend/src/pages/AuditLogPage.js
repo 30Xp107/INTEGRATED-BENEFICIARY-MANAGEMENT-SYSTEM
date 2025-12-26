@@ -110,12 +110,12 @@ const AuditLogPage = () => {
       <Card className="border-stone-200 shadow-sm">
         <CardContent className="p-4">
           <div className="flex gap-4">
-            <Select value={moduleFilter} onValueChange={setModuleFilter}>
+            <Select value={moduleFilter || "all"} onValueChange={(v) => setModuleFilter(v === "all" ? "" : v)}>
               <SelectTrigger className="w-48" data-testid="audit-module-filter">
                 <SelectValue placeholder="All Modules" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="">All Modules</SelectItem>
+                <SelectItem value="all">All Modules</SelectItem>
                 {uniqueModules.map((module) => (
                   <SelectItem key={module} value={module}>
                     {module}

@@ -216,12 +216,12 @@ const AreasPage = () => {
       <Card className="border-stone-200 shadow-sm">
         <CardContent className="p-4">
           <div className="flex gap-4">
-            <Select value={typeFilter} onValueChange={setTypeFilter}>
+            <Select value={typeFilter || "all"} onValueChange={(v) => setTypeFilter(v === "all" ? "" : v)}>
               <SelectTrigger className="w-48" data-testid="areas-type-filter">
                 <SelectValue placeholder="All Types" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="">All Types</SelectItem>
+                <SelectItem value="all">All Types</SelectItem>
                 <SelectItem value="province">Provinces</SelectItem>
                 <SelectItem value="municipality">Municipalities</SelectItem>
                 <SelectItem value="barangay">Barangays</SelectItem>
