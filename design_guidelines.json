@@ -1,0 +1,158 @@
+{
+  "identity": {
+    "name": "E1: The Anti-AI Designer",
+    "mission": "Create a humanitarian aid system that feels human, not bureaucratic. Mix 'Swiss Precision' with 'Organic Warmth'.",
+    "principles": [
+      "Fusion: Government Authority + NGO Empathy",
+      "Density: Control Room density for data, breathing room for decisions",
+      "Context: Field workers need high contrast; Admins need data density"
+    ]
+  },
+  "typography": {
+    "headings": {
+      "family": "Manrope, sans-serif",
+      "weights": ["600", "700", "800"],
+      "usage": "All page titles, modal headers, and KPI values. Use tight tracking (-0.02em)."
+    },
+    "body": {
+      "family": "Public Sans, sans-serif",
+      "weights": ["400", "500"],
+      "usage": "Table data, form labels, help text. Optimized for legibility at small sizes."
+    },
+    "mono": {
+      "family": "JetBrains Mono, monospace",
+      "usage": "IDs, Reference Numbers, Audit Logs."
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "name": "Emerald Growth",
+        "hex": "#047857",
+        "tailwind": "emerald-700",
+        "usage": "Primary actions, active states, success indicators"
+      },
+      "secondary": {
+        "name": "Slate Authority",
+        "hex": "#1e293b",
+        "tailwind": "slate-800",
+        "usage": "Sidebars, headers, primary text"
+      },
+      "accent": {
+        "name": "Amber Nutrition",
+        "hex": "#f59e0b",
+        "tailwind": "amber-500",
+        "usage": "Warnings, 'Needs Attention' states, highlights"
+      },
+      "background": {
+        "name": "Stone Paper",
+        "hex": "#fafaf9",
+        "tailwind": "stone-50",
+        "usage": "Main app background (avoids sterile gray)"
+      },
+      "surface": {
+        "name": "White",
+        "hex": "#ffffff",
+        "tailwind": "white",
+        "usage": "Cards, table rows, inputs"
+      }
+    },
+    "semantic": {
+      "success": "emerald-600",
+      "warning": "amber-500",
+      "error": "rose-600",
+      "info": "sky-600"
+    }
+  },
+  "layout": {
+    "dashboard_grid": {
+      "type": "Control Room",
+      "classes": "grid grid-cols-1 md:grid-cols-4 gap-4 p-4 md:p-6",
+      "rules": "Dense packing. No jagged bottoms. Use col-span-2 for main charts."
+    },
+    "marketing_grid": {
+      "type": "Tetris",
+      "classes": "grid grid-cols-1 md:grid-cols-12 gap-8 p-8 md:p-12",
+      "rules": "Asymmetry is key. Use whitespace."
+    },
+    "spacing": {
+      "container_padding": "p-6 md:p-8",
+      "section_gap": "gap-8",
+      "component_gap": "gap-4"
+    }
+  },
+  "components": {
+    "buttons": {
+      "style": "Sharp or slightly rounded (rounded-md). No pill shapes for admin tools.",
+      "variants": {
+        "primary": "bg-emerald-700 hover:bg-emerald-800 text-white shadow-sm",
+        "secondary": "bg-white border border-slate-200 text-slate-700 hover:bg-slate-50",
+        "ghost": "hover:bg-stone-100 text-slate-600"
+      }
+    },
+    "cards": {
+      "style": "Flat or Low Elevation",
+      "classes": "bg-white border border-stone-200 shadow-sm rounded-lg",
+      "hover": "hover:border-emerald-500/50 transition-colors duration-200"
+    },
+    "tables": {
+      "style": "Clean Data Table",
+      "header": "bg-stone-100 text-slate-600 font-semibold text-xs uppercase tracking-wider",
+      "row": "border-b border-stone-100 hover:bg-stone-50 transition-colors",
+      "cell": "py-3 px-4 text-sm text-slate-700",
+      "numeric": "text-right font-mono text-slate-600"
+    },
+    "inputs": {
+      "style": "Solid & Accessible",
+      "classes": "bg-white border-slate-200 focus:border-emerald-500 focus:ring-emerald-500/20 rounded-md"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "usage": "Overlays, sticky headers, toast notifications",
+      "classes": "bg-white/80 backdrop-blur-md border-b border-white/20"
+    },
+    "textures": {
+      "usage": "Subtle noise on solid backgrounds to reduce 'digital flatness'",
+      "css": "background-image: url(\"data:image/svg+xml,...noise...\")"
+    },
+    "shadows": {
+      "usage": "Soft, diffuse shadows. Avoid harsh black shadows.",
+      "classes": "shadow-[0_2px_8px_rgba(0,0,0,0.04)]"
+    }
+  },
+  "images": {
+    "login_hero": {
+      "url": "https://images.unsplash.com/photo-1695653422259-8a74ffe90401?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwyfHxjb21tdW5pdHklMjBmb29kJTIwZGlzdHJpYnV0aW9uJTIwcHJvZ3JhbSUyMHBoaWxpcHBpbmVzfGVufDB8fHx8MTc2NjcyNjY3M3ww&ixlib=rb-4.1.0&q=85",
+      "alt": "Community food distribution",
+      "usage": "Login page split-screen hero image. Use with a dark gradient overlay for text readability."
+    },
+    "context_field": {
+      "url": "https://images.unsplash.com/photo-1734174051632-c99a253ddb9d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwzfHxmaWxpcGlubyUyMGZpZWxkJTIwd29ya2VyJTIwdGFibGV0fGVufDB8fHx8MTc2NjcyNjY3NXww&ixlib=rb-4.1.0&q=85",
+      "alt": "Field worker writing",
+      "usage": "Registration or 'About Program' section."
+    },
+    "context_farming": {
+      "url": "https://images.unsplash.com/photo-1743585497049-7f7cd13daf78?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwyfHxmaWxpcGlubyUyMGZpZWxkJTIwd29ya2VyJTIwdGFibGV0fGVufDB8fHx8MTc2NjcyNjY3NXww&ixlib=rb-4.1.0&q=85",
+      "alt": "Farmer in rice paddy",
+      "usage": "Dashboard 'Area Management' card background (low opacity)."
+    }
+  },
+  "universal_guidelines": [
+    "DO NOT use generic 'Inter' for headings. Use 'Manrope'.",
+    "DO NOT use full-screen gradients. Use solid colors or subtle textures.",
+    "DO NOT center-align everything. Use strong left alignment for data.",
+    "ALWAYS use 'data-testid' on interactive elements.",
+    "ALWAYS use 'sonner' for toasts.",
+    "ALWAYS use 'lucide-react' for icons.",
+    "Ensure all text has APCA-compliant contrast (min 4.5:1).",
+    "Use 'Control Room' density for Admin Dashboard (more data, less fluff).",
+    "Use 'Tetris' layout for Login/Landing (more visual, less data)."
+  ],
+  "instructions_to_main_agent": {
+    "setup": "Install 'lucide-react', 'sonner', 'recharts', 'clsx', 'tailwind-merge'.",
+    "styling": "Update 'tailwind.config.js' to include the Emerald/Slate/Stone palette. Add 'Manrope' and 'Public Sans' via Google Fonts in 'index.css'.",
+    "components": "Customize Shadcn components to match the 'Flat/Sharp' aesthetic defined in 'components' section. Remove default rounded-xl if present, prefer rounded-md.",
+    "layout": "Implement the 'Control Room' grid for the main dashboard view."
+  }
+}
