@@ -1,0 +1,142 @@
+{
+  "summary": {
+    "total_tests": 22,
+    "passed_tests": 20,
+    "success_rate": 90.9,
+    "timestamp": "2025-12-26T05:37:32.182908"
+  },
+  "detailed_results": [
+    {
+      "test": "Setup Admin",
+      "status": "FAIL",
+      "details": "Status: 400 (Expected: 200) - Admin already exists",
+      "timestamp": "2025-12-26T05:37:30.695128"
+    },
+    {
+      "test": "Admin Login",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-26T05:37:30.956543"
+    },
+    {
+      "test": "Admin Token Retrieved",
+      "status": "PASS",
+      "details": "Token stored for subsequent tests",
+      "timestamp": "2025-12-26T05:37:30.957187"
+    },
+    {
+      "test": "User Registration",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-26T05:37:31.261303"
+    },
+    {
+      "test": "Pending User Login (Should Fail)",
+      "status": "PASS",
+      "details": "Status: 403",
+      "timestamp": "2025-12-26T05:37:31.522152"
+    },
+    {
+      "test": "Dashboard Stats",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-26T05:37:31.560754"
+    },
+    {
+      "test": "Dashboard Stats Fields",
+      "status": "PASS",
+      "details": "All required fields present",
+      "timestamp": "2025-12-26T05:37:31.561440"
+    },
+    {
+      "test": "Create Province",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-26T05:37:31.618356"
+    },
+    {
+      "test": "Create Municipality",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-26T05:37:31.658618"
+    },
+    {
+      "test": "Get Areas",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-26T05:37:31.693059"
+    },
+    {
+      "test": "Create Beneficiary",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-26T05:37:31.752271"
+    },
+    {
+      "test": "Get Beneficiaries",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-26T05:37:31.789575"
+    },
+    {
+      "test": "Update Beneficiary",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-26T05:37:31.827492"
+    },
+    {
+      "test": "Create Redemption",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-26T05:37:31.881735"
+    },
+    {
+      "test": "Get Redemptions",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-26T05:37:31.916880"
+    },
+    {
+      "test": "Create NES Record",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-26T05:37:31.962528"
+    },
+    {
+      "test": "Get NES Records",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-26T05:37:32.001008"
+    },
+    {
+      "test": "Get Users",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-26T05:37:32.036007"
+    },
+    {
+      "test": "Get Pending Users",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-26T05:37:32.073088"
+    },
+    {
+      "test": "Get Audit Logs",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-12-26T05:37:32.111348"
+    },
+    {
+      "test": "Unauthorized Admin Access",
+      "status": "FAIL",
+      "details": "Status: 403 (Expected: 401) - Not authenticated",
+      "timestamp": "2025-12-26T05:37:32.147191"
+    },
+    {
+      "test": "Invalid Token Access",
+      "status": "PASS",
+      "details": "Status: 401",
+      "timestamp": "2025-12-26T05:37:32.181987"
+    }
+  ]
+}
